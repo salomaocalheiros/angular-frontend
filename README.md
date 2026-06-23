@@ -1,29 +1,62 @@
-# README #
+﻿# Angular Frontend
 
-This README would normally document whatever steps are necessary to get your application up and running.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
 
-### What is this repository for? ###
+> RepositÃ³rio do projeto **Angular Frontend**.
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+## Tecnologias
 
-### How do I get set up? ###
+- TypeScript
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+## Como rodar
 
-### Contribution guidelines ###
+### PrÃ©-requisitos
 
-* Writing tests
-* Code review
-* Other guidelines
+- Node.js 18+ e npm
 
-### Who do I talk to? ###
+### InstalaÃ§Ã£o
 
-* Repo owner or admin
-* Other community or team contact
+```bash
+git clone https://github.com/salomaocalheiros/angular-frontend.git
+cd angular-frontend
+npm install
+```
+
+### ExecuÃ§Ã£o
+
+```bash
+npm start
+```
+
+## Estrutura do projeto
+
+```
+angular-frontend/
+├── src/
+│   ├── app/
+│   ├── assets/
+│   ├── environments/
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── main.ts
+│   ├── polyfills.ts
+│   └── styles.scss
+├── .browserslistrc
+├── .gitignore
+├── angular.json
+├── package.json
+├── package-lock.json
+├── proxy.conf.js
+├── README.md
+├── tsconfig.app.json
+├── tsconfig.json
+└── yarn.lock
+```
+
+## ContribuiÃ§Ã£o
+
+ContribuiÃ§Ãµes sÃ£o bem-vindas. Abra uma issue ou envie um pull request.
+
+---
+
+**Autor:** [SalomÃ£o Calheiros](https://github.com/salomaocalheiros)
